@@ -1,4 +1,4 @@
-**Read in another language:** [Español](https://translate.google.com/translate?sl=en&tl=es&u=https://github.com/mrbobbitt/ReadingClass/blob/43b8a72a49677c16cfe1227e85e90cc83fc8c26c/NTIGuidance(https://github.com/mrbobbitt/ReadingClass/blob/43b8a72a49677c16cfe1227e85e90cc83fc8c26c/NTIGuidance))| [More Languages](https://translate.google.com/translate?sl=en&tl=es&u=https://yourusername.github.io/reading/)
+**Read in another language:** [Español](https://translate.google.com/translate?sl=en&tl=es&u=https://github.com/mrbobbitt/ReadingClass/blob/fc923f12913744209598cb31814db47ba4e25cde/NTIGuidance.md(https://github.com/mrbobbitt/ReadingClass/blob/fc923f12913744209598cb31814db47ba4e25cde/NTIGuidance.md))| [More Languages](https://translate.google.com/translate?sl=en&tl=es&u=https://github.com/mrbobbitt/ReadingClass/blob/fc923f12913744209598cb31814db47ba4e25cde/NTIGuidance.md)
 # 4th Grade NTI Guidance
 ## Chromebook Guidance
   - Chromebooks and chargers will be sent home every day.
